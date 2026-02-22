@@ -1,16 +1,29 @@
-## Hi there 👋
+# Ciao, sono Pierluigi! 👋
 
-<!--
-**pierluigi-ruffolo/pierluigi-ruffolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Web Developer | Mechatronics Enthusiast | Problem Solver
 
-Here are some ideas to get you started:
+Vengo dal mondo della **Meccatronica** e del **Customer Management**, un percorso che ha forgiato il mio approccio analitico. Oggi smonto e rimonto righe di codice con la stessa precisione con cui gestivo sistemi meccanici.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Il mio Stack Tecnologico
+
+**Backend (Dove la logica comanda)**
+* **Node.js & Express** - Per costruire motori digitali solidi.
+* **MySQL** - Perché i dati vanno trattati con ordine e disciplina.
+
+**Frontend (L'interfaccia con l'utente)**
+* **JavaScript (ES6+)** - Il cuore pulsante di ogni mia applicazione.
+* **React** - Per creare UI dinamiche e reattive.
+* **HTML5 & CSS3** - Struttura e stile.
+
+**Strumenti d'Officina**
+* **Git & GitHub** - Il mio sistema di controllo versione.
+* **VS Code** - Dove passo la maggior parte del mio tempo.
+
+---
+
+### 📫 Contatti
+* **LinkedIn:** [Pierluigi Ruffolo](https://www.linkedin.com/in/pierluigi-ruffolo-76332b27a/)
+* **Email:** [pierluigi.ruffolo@tim.it]
+* **Location:** Cosenza, Italy 🇮🇹
